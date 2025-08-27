@@ -1,0 +1,21 @@
+name: Bug
+description: Something isn’t working
+labels: ["bug", "priority: med"]
+body:
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+  - type: input
+    id: url
+    attributes:
+      label: URL / steps to reproduce
+      placeholder: Include device + browser if helpful
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots
