@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+html, body { @apply bg-ink text-paper; }
+
+.btn { @apply inline-flex items-center justify-center rounded-2xl px-5 py-3 font-medium transition; }
+.btn-primary { @apply bg-accent text-ink hover:opacity-90 focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-ink; }
+.btn-ghost { @apply border border-line text-paper hover:bg-line/30; }
+
+.chip { @apply inline-flex items-center rounded-full border border-line px-3 py-1 text-xs text-paper/80; }
+.card { @apply rounded-3xl border border-line/70 bg-white/[0.02] p-6; }
+.blur-locked { filter: blur(3px); }
+a { @apply underline-offset-4 hover:underline; }
